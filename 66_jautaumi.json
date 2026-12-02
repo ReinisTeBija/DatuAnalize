@@ -1,0 +1,52 @@
+[
+    {
+        "teksts": "Kāda ir Latvijas galvaspilsēta?",
+        "varianti": ["Rīga", "Liepāja", "Jelgava"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Cik ir 167 + 5?",
+        "varianti": ["172", "170", "175"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kura valoda tiek izmantota Python programmēšanā?",
+        "varianti": ["Python", "HTML", "CSS"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Cik dienu ir nedēļā?",
+        "varianti": ["5", "6", "7"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Kura planēta ir vistuvāk Saulei?",
+        "varianti": ["Marss", "Merkurs", "Zeme"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kāds ir ūdens ķīmiskais apzīmējums?",
+        "varianti": ["CO2", "O2", "H2O"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Cik ir 10 * 2?",
+        "varianti": ["20", "12", "30"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kurā kontinentā atrodas Latvija?",
+        "varianti": ["Āzija", "Eiropa", "Āfrika"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kā sauc Python funkciju, kas izvada tekstu?",
+        "varianti": ["input()", "print()", "open()"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Cik mēnešu ir gadā?",
+        "varianti": ["32", "11", "12"],
+        "pareizais": 2
+    }
+]
