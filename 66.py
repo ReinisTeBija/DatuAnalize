@@ -29,4 +29,22 @@ for j in izvele:
 
 print(f"{vards}, Tu ieguvi {punkti} punktus no 5.")
 
+with open("66_rezultati.csv", mode='a', encoding='utf-8', newline='') as fails:
+    fails.write(f"{vards},{punkti}\n")
+
+rezultati = []
+with open("66_rezultati.csv", mode='r', encoding='utf-8') as fails:
+    for rinda in fails:
+        dati = rinda.strip().split(",")
+        vards = dati[0]
+        punkti = int(dati[1])
+        rezultati.append((vards, punkti))
+
+rezultati.sort(key=lambda x: x[1], reverse=True)
+
+print("TOP 5 rezultāti:")
+
+for nr, (vards, punkti) in enumerate(rezultati[:5], 1):
+    print(f"{nr}. {vards} - {punkti} punkti")
+
 
